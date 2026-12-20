@@ -126,4 +126,6 @@ Notes:
 
 ## 📜 License
 
-MIT
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+This project is licensed under [MITNC-1.0](LICENSE) — © 2025 cupkappu.

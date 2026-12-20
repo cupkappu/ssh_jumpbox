@@ -125,4 +125,6 @@ mosh --ssh="ssh -p 2222" host1@jumpbox.example.com
 
 ## 📜 License
 
-MIT
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+本项目采用 [MITNC-1.0](LICENSE) 许可 — © 2025 cupkappu。
