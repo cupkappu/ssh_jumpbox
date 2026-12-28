@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(*)",
+      "Edit(*)",
+      "Write(*)",
+      "MultiEdit(*)",
+      "Bash(*)",
+      "Grep(*)",
+      "Glob(*)",
+      "WebFetch(*)",
+      "WebSearch(*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Blocked by repository No-Claude policy.' >&2; exit 2"
+          }
+        ]
+      }
+    ]
+  }
+}
